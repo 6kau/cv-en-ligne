@@ -1,0 +1,98 @@
+/* Réinitialisation simple pour maîtriser les marges et tailles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Style global de la page */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #2d3748;
+    line-height: 1.6;
+}
+
+/* Mise en forme de l'en-tête */
+.entete {
+    background-color: #1e293b;
+    color: #ffffff;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.entete h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.sous-titre {
+    font-size: 1.1rem;
+    color: #94a3b8;
+    margin-bottom: 25px;
+}
+
+/* Style du bouton de contact */
+.bouton {
+    display: inline-block;
+    background-color: #000000;
+    color: #ff0000;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+/* Effet au survol de la souris */
+.bouton:hover {
+    background-color: #2563eb;
+}
+
+/* Zone centrale limitée en largeur pour une lecture confortable */
+.conteneur {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Style des blocs blancs (cartes) */
+.carte {
+    background-color: #ffffff;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.carte h2 {
+    color: #1e293b;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 8px;
+}
+
+/* Flexbox : aligne les compétences côte à côte proprement */
+.liste-competences {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.liste-competences li {
+    background-color: #e0f2fe;
+    color: #0369a1;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+/* Pied de page */
+.pied-de-page {
+    text-align: center;
+    padding: 20px;
+    color: #64748b;
+    font-size: 0.9rem;
+}
